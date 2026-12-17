@@ -1,0 +1,14 @@
+# Second environment, only for MACE (heights.py calls relax.py with this Python).
+# After creating it: export STEMSYM_MLIP_PYTHON=$(conda run -n stemsym_mace which python)
+name: stemsym_mace
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.5.1
+      - e3nn==0.4.4
+      - mace-torch==0.3.16
+      - ase==3.29.0
+      - spglib==2.5.0

@@ -1,0 +1,20 @@
+# Environment for the network part. Versions are the ones the results were produced with.
+name: stemsym
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch==2.14.1
+      - numpy==2.2.6
+      - scipy==1.14.0
+      - pandas==2.2.2
+      - pyarrow==25.0.1
+      - pillow==12.3.0
+      - spglib==2.7.0
+      - pymatgen==2025.10.7
+      - jarvis-tools==2026.6.12
+      - ase==3.24.0
+      - scikit-learn==1.6.1
+# MACE needs older versions of some packages, so it lives in its own environment: environment_mace.yml
